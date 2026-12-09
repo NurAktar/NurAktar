@@ -20,13 +20,13 @@ I specialize in building robust backends that do all the heavy lifting for your 
 ## Rapidfire  
 <table><tr><td valign="top" width="50%">
 
-- ###### 🛠️ I’m currently working on AI sales Agent [private repo]  
+- ###### 🛠️ I'm a Developer
   
 
-- ###### 🌱 I’m currently learning webpack  
+- ###### 🌱 I’m Founder of CLoudifychat.com
   
 
-- ###### ⚡ Fun fact: I think I'm funny.  
+- ###### ⚡ Fun fact: I think I'm funny.
 
 
 </td><td valign="top" width="50%">
